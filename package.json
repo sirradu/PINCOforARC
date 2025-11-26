@@ -1,0 +1,28 @@
+{
+  "name": "plinko-arc",
+  "version": "1.0.0",
+  "description": "Plinko game on Arc Testnet blockchain",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network arcTestnet",
+    "serve": "python -m http.server 8000 --directory frontend"
+  },
+  "keywords": [
+    "blockchain",
+    "plinko",
+    "arc",
+    "solidity",
+    "game"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0"
+  }
+}
